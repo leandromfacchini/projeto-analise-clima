@@ -1,0 +1,110 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Ambientes Virtuais
+# ==============================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ==============================
+# Distribuição / Build
+# ==============================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ==============================
+# Testes / Coverage
+# ==============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# IDEs / Editores
+# ==============================
+
+# VS Code
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# ==============================
+# Sistema Operacional
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Arquivos de Configuração Sensíveis
+# ==============================
+*.env
+*.ini
+*.cfg
+secrets.yaml
+secrets.yml
+
+# ==============================
+# Cache de ferramentas
+# ==============================
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ==============================
+# Dados (Data Science)
+# ==============================
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+
+# ==============================
+# Modelos treinados
+# ==============================
+models/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# ==============================
+# Outros
+# ==============================
+*.tmp
+*.swp
